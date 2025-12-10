@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo List</title>
+    <link rel="shortcut icon" content="🎯" type="image/x-icon">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="todo-container">
+        <div class="header">
+            <h1>🎯My Tasks</h1>
+            <p class="date" id="current-date">Monday, December 1, 2025</p>
+        </div>
+
+        <div class="input-container">
+            <input type="text" id="todo-input" placeholder="What do you need to do today?" autocomplete="off" />
+            <button id="add-btn">Add</button>
+        </div>
+
+        <ul id="todo-list">
+            <div class="empty-state">
+                <div class="empty-state-icon">📝</div>
+                <p class="empty-state-text">No tasks yet. Add one to get started!</p>
+            </div>
+        </ul>
+        
+
+        <div class="stats">
+            <div class="stat">
+                <span class="stat-number" id="total-tasks">0</span>
+                <span class="stat-label">Total</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number" id="completed-tasks">0</span>
+                <span class="stat-label">Completed</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
